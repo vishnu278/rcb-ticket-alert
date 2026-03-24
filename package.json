@@ -1,0 +1,12 @@
+{
+  "name": "rcb-ticket-watch",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monitor the RCB ticket page and send Telegram alerts when it changes.",
+  "scripts": {
+    "start": "node rcb-ticket-watch.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
